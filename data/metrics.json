@@ -1,0 +1,25 @@
+{
+  "train_scenes": 32,
+  "train_patches": 2048,
+  "test_scenes": 8,
+  "patch_size": 8,
+  "components": 12,
+  "noise_sigma": 0.12,
+  "summary": [
+    {
+      "method": "noisy",
+      "mse": 0.013335990131575524,
+      "psnr_db": 18.750786691655193
+    },
+    {
+      "method": "pca",
+      "mse": 0.004788472256040923,
+      "psnr_db": 23.28439511228639
+    },
+    {
+      "method": "blur",
+      "mse": 0.0035020411418464105,
+      "psnr_db": 24.594814079343774
+    }
+  ]
+}
